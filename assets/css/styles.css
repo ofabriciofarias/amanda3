@@ -1,0 +1,438 @@
+
+/* Importação das fontes */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap');
+
+/* Definição das Cores */
+:root {
+    --primary-color: #A2A684;
+    --secondary-color: #F7F5F2;
+    --accent-color: #5C6D57;
+    --text-color: #333333;
+    --background-color: #FFFFFF;
+}
+
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.8;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+/* Estilos Globais */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--primary-color);
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background 0.3s ease;
+    border: 2px solid var(--primary-color);
+}
+
+.btn:hover {
+    background: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+}
+
+.btn-secondary:hover {
+    background: var(--primary-color);
+    color: #fff;
+}
+
+/* Cabeçalho */
+.main-header {
+    background: #fff;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.logo h3 {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; /* Use Helvetica */
+    font-size: 2.2em; /* Adjusted font size */
+    font-weight: 300; /* Set font weight to light */
+    color: var(--primary-color); /* Use primary color for the name */
+    margin: 0; /* Remove default margin */
+    line-height: 1; /* Adjust line height */
+    text-decoration: none; /* Ensure no underline */
+}
+
+.main-header .logo a {
+    text-decoration: none !important; /* Remove underline from the link */
+    border-bottom: none !important; /* Ensure no border-bottom */
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+}
+
+.main-nav li {
+    margin-left: 30px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 700;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.main-nav a:hover, .main-nav a.active {
+    color: var(--primary-color);
+    border-bottom-color: var(--primary-color);
+}
+
+/* Seção Hero */
+.hero {
+    background-color: var(--secondary-color);
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3.5em;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Seção Sobre Mim (Home) */
+.about-me {
+    padding: 80px 0;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-image img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.about-text h2 {
+    text-align: left;
+}
+
+/* Seção de Serviços (Home) */
+.services {
+    padding: 80px 0;
+    background-color: var(--secondary-color);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+}
+
+.service-card h3 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+/* Seção de Contato (CTA na Home) */
+.contact-cta {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.contact-cta h2 {
+    color: #fff;
+}
+
+.contact-cta p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-cta .btn {
+    background: #fff;
+    color: var(--primary-color);
+}
+
+.contact-cta .btn:hover {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+/* Rodapé */
+.main-footer {
+    background: var(--secondary-color);
+    color: var(--text-color);
+    padding: 60px 0;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.footer-content h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+.social-links {
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.social-links a {
+    margin: 0 15px;
+    display: inline-block;
+}
+
+.social-links img {
+    height: 30px;
+    transition: transform 0.3s ease;
+}
+
+.social-links a:hover img {
+    transform: scale(1.1);
+}
+
+.footer-bottom {
+    margin-top: 30px;
+    font-size: 0.9em;
+    border-top: 1px solid #ddd;
+    padding-top: 30px;
+}
+
+/* --- ESTILOS DAS PÁGINAS INTERNAS --- */
+
+.page-header {
+    background: var(--secondary-color);
+    padding: 60px 0;
+    text-align: center;
+}
+
+.page-header h1 {
+    color: var(--primary-color);
+}
+
+/* Página Sobre */
+.about-content {
+    padding: 80px 0;
+}
+
+.about-grid-detailed {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+.about-image-main img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.about-text-main h2 {
+    text-align: left;
+}
+
+/* Página Serviços */
+.services-list {
+    padding: 80px 0;
+}
+
+.service-item {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.service-item:nth-child(even) .service-image {
+    order: 2;
+}
+
+.service-image img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.service-text h2 {
+    text-align: left;
+    font-size: 2em;
+}
+
+/* Página Contato */
+.contact-form-section {
+    padding: 80px 0;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    background: var(--secondary-color);
+    padding: 60px;
+    border-radius: 10px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1em;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.contact-info-block h2 {
+    text-align: left;
+}
+
+/* --- RESPONSIVIDADE --- */
+@media (max-width: 992px) {
+    .about-grid, .about-grid-detailed, .service-item, .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-item:nth-child(even) .service-image {
+        order: 0;
+    }
+
+    .about-text h2, .about-text-main h2, .service-text h2, .contact-info-block h2 {
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.5em;
+    }
+
+    h2 {
+        font-size: 2em;
+    }
+
+    .main-header .container {
+        flex-direction: column;
+    }
+
+    .logo {
+        margin-bottom: 20px;
+    }
+
+    .main-nav ul {
+        padding: 0;
+    }
+
+    .main-nav li {
+        margin: 0 15px;
+    }
+
+    .hero {
+        padding: 60px 0;
+    }
+
+    .hero h1 {
+        font-size: 2.8em;
+    }
+}
